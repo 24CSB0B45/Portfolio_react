@@ -1,0 +1,67 @@
+.project-card {
+  --card-shadow: 0 4px 12px rgba(26, 31, 43, 0.08);
+  --card-shadow-hover: 0 10px 24px rgba(26, 31, 43, 0.15);
+  background-color: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: var(--card-shadow);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+[data-theme='dark'] .project-card {
+  --card-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+  --card-shadow-hover: 0 10px 24px rgba(0, 0, 0, 0.45);
+}
+
+.project-card:hover,
+.project-card:focus-within {
+  transform: translateY(-6px);
+  box-shadow: var(--card-shadow-hover);
+}
+
+.project-card img {
+  width: 100%;
+  height: auto;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.project-card-body {
+  padding: 1rem 2rem 2rem;
+}
+
+.project-card-body p {
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+}
+
+.project-features {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin: 0.5rem 0 1rem;
+  padding-left: 1.1rem;
+  list-style: disc;
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+}
+
+.project-card-actions {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.btn-small {
+  padding: 0.45rem 0.9rem;
+  font-size: 0.85rem;
+  border-radius: 8px;
+}
+
+.project-links {
+  display: flex;
+  gap: 2rem;
+  font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  font-weight: 600;
+}

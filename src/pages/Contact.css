@@ -1,0 +1,35 @@
+.contact {
+  padding: 6rem 0;
+}
+
+.contact-div {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 4rem;
+  align-items: start;
+}
+
+.contact-details {
+  margin-top: 2rem;
+}
+
+.contact-details li {
+  margin-bottom: 1rem;
+}
+
+.contact-label {
+  font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  font-weight: 700;
+  margin-right: 0.4em;
+}
+
+@media (max-width: 768px) {
+  .contact {
+    padding: 3.5rem 0;
+  }
+
+  .contact-div {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+}
