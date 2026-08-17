@@ -107,3 +107,10 @@ App (ThemeProvider, BrowserRouter)
 - The `/projects/:projectId` "not found" state and the global 404 page
   are intentionally different components — the former keeps you inside
   the Projects context, the latter is the generic catch-all.
+
+## AI Assistance
+
+Portions of this project were developed with AI assistance  —
+specifically for code snippets and documentation syntax. All
+architectural decisions, component structure, and logic were reviewed
+and written/verified by me.
